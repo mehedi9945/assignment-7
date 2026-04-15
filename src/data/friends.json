@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Sofia Martinez",
+    "picture": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80",
+    "email": "sofia.martinez@example.com",
+    "days_since_contact": 18,
+    "status": "almost due",
+    "tags": ["college", "close friend"],
+    "bio": "Met in the architecture studio. We plan weekend hikes and sketching trips.",
+    "goal": 14,
+    "next_due_date": "2025-06-18"
+  },
+  {
+    "id": 2,
+    "name": "Marcus Green",
+    "picture": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
+    "email": "marcus.green@example.com",
+    "days_since_contact": 27,
+    "status": "overdue",
+    "tags": ["work", "project partner"],
+    "bio": "Product lead at the startup. We meet monthly to sync on goals and design reviews.",
+    "goal": 20,
+    "next_due_date": "2025-05-30"
+  },
+  {
+    "id": 3,
+    "name": "Amina Patel",
+    "picture": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80",
+    "email": "amina.patel@example.com",
+    "days_since_contact": 5,
+    "status": "on-track",
+    "tags": ["work", "mentor"],
+    "bio": "My former internship manager. We keep our weekly coaching calls and planning sessions.",
+    "goal": 14,
+    "next_due_date": "2025-07-03"
+  },
+  {
+    "id": 4,
+    "name": "Leo Kim",
+    "picture": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=400&q=80",
+    "email": "leo.kim@example.com",
+    "days_since_contact": 12,
+    "status": "almost due",
+    "tags": ["gaming", "college"],
+    "bio": "Teammate from the esports club. We catch up every couple of weeks about tournaments.",
+    "goal": 14,
+    "next_due_date": "2025-06-02"
+  },
+  {
+    "id": 5,
+    "name": "Elena Rossi",
+    "picture": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80&sat=-100",
+    "email": "elena.rossi@example.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": ["family", "close friend"],
+    "bio": "Childhood friend who now lives overseas. We have weekly video check-ins and travel plans.",
+    "goal": 14,
+    "next_due_date": "2025-07-11"
+  },
+  {
+    "id": 6,
+    "name": "Noah Bennett",
+    "picture": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
+    "email": "noah.bennett@example.com",
+    "days_since_contact": 9,
+    "status": "on-track",
+    "tags": ["gym", "network"],
+    "bio": "Gym buddy and mentor for career development. We text after our sessions and share progress updates.",
+    "goal": 14,
+    "next_due_date": "2025-06-25"
+  },
+  {
+    "id": 7,
+    "name": "Priya Sharma",
+    "picture": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80",
+    "email": "priya.sharma@example.com",
+    "days_since_contact": 16,
+    "status": "almost due",
+    "tags": ["family", "book club"],
+    "bio": "Cousin and book club organizer. We plan monthly coffee chats and reading nights.",
+    "goal": 21,
+    "next_due_date": "2025-06-29"
+  },
+  {
+    "id": 8,
+    "name": "Jordan Lee",
+    "picture": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80&sat=40",
+    "email": "jordan.lee@example.com",
+    "days_since_contact": 22,
+    "status": "overdue",
+    "tags": ["startup", "investor"],
+    "bio": "Business mentor and investor contact. We schedule check-ins around fundraising milestones.",
+    "goal": 18,
+    "next_due_date": "2025-06-05"
+  }
+]
